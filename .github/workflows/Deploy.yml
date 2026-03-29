@@ -55,7 +55,7 @@ jobs:
         server_port: 587
         secure: false
         username: hamzashaikhali20@gmail.com
-        password: newtkhohsoiozfmq
+        password: fchg bdmu rlzd smss
         subject: "Deployment Notification - Business Logo Design"
         body: |
           The deployment to the server has been successfully completed.
@@ -63,5 +63,5 @@ jobs:
           Repository: ${{ github.repository }}
           Branch: ${{ github.ref }}
           Site URL: "https://cicd.ressenza.pk"
-        to: hamza.ali@voxtrongroup.com
-        from: hamzashaikhali20@gmail.com
+        to: librastudioes@gmail.com
+        from: yousufh687@gmail.com
