@@ -54,8 +54,8 @@ jobs:
         server_address: smtp.gmail.com
         server_port: 587
         secure: false
-        username: hamzashaikhali20@gmail.com
-        password: fchg bdmu rlzd smss
+        username: yousufh687gmail.com
+        password: fchgbdmurlzdsmss
         subject: "Deployment Notification - Business Logo Design"
         body: |
           The deployment to the server has been successfully completed.
